@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.log
+*.txt
+cookies.json
+cookies.pkl
+app_logs.txt
+message_received_logs.txt
+
